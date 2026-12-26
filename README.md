@@ -21,7 +21,7 @@ The aim is a small app that is finished and easy to explain, rather than a big o
 | Framework | Next.js (App Router) + TypeScript |
 | Styling | Tailwind CSS |
 | Auth | Better Auth (email + password) |
-| Database | MongoDB (official driver) |
+| Database | MongoDB with Mongoose |
 | Validation | Zod |
 | Tests | Vitest + mongodb-memory-server |
 | Package manager | Bun |
